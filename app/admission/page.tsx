@@ -1,6 +1,6 @@
 'use client'
 import { useState } from 'react'
-import { supabase } from '@/lib/supabase'
+import { supabase } from '../../lib/supabase'
 
 export default function Admission() {
   const [form, setForm] = useState({
@@ -22,7 +22,6 @@ export default function Admission() {
       <p><b>Age Limit:</b> Not less than 18 years as at 1st August of the year of entry.</p>
       <p><b>Diploma:</b> Five credits in WASC/GCE & SSCE/NECO including English.</p>
       <p><b>Certificate:</b> Senior Secondary School Certificate and not less than 25 years of age.</p>
-
       <h2>Apply Online</h2>
       <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
         <input required placeholder="Full Name" style={{ padding: '12px', border: '1px solid #ccc', borderRadius: '8px' }} onChange={e => setForm({...form, full_name: e.target.value})} />
