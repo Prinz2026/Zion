@@ -1,0 +1,36 @@
+export default function About() {
+  return (
+    <main style={{ fontFamily: 'sans-serif', padding: '40px 20px', maxWidth: '800px', margin: '0 auto' }}>
+      <h1>About Us</h1>
+      <p><b>Motto:</b> "But we will give ourselves continually to prayer and to the ministry of the word." Acts 6:4</p>
+
+      <h2>History</h2>
+      <p>The vision for Zion Missionary Theological College, Kabba was received in the 1980s after intermittent prayer for divine direction in life and ministry. The Institute for Prayer and Missions was inaugurated on 1st May, 2000 and after about four years, the Zion Missionary Theological College took off with 10 pioneering students on the 12th November, 2004 with Evang. Sam Arowosafe as its pioneering Provost.</p>
+
+      <h2>Mission</h2>
+      <p>The College is a non-denominational, inter-ministerial Missionary / Evangelistic training institution for Pastors, Evangelists, Elders, Deacons, Bi-vocational Ministers and Civil Servants who desire to have a deeper and more solid relationship with the Lord.</p>
+
+      <h2>Vision</h2>
+      <p>Zion Missionary Theological College is a college for servicing church leaders and workers who desire to refill and renew their vision, rekindle their zeal for prayer and soul winning through practical evangelism training, crusades, and missionary outreaches.</p>
+
+      <h2>Focus</h2>
+      <p>Godly living and obedience to the Great Commission is the heartbeat of God that must be emphasized with prevailing prayer and preaching (Acts 6:4).</p>
+
+      <h2>Philosophy of Education</h2>
+      <p>ZMTC philosophy of education is grounded in the inspired and infallible word of God. It is a philosophy guided by the desire to balance sound academic learning, practical ministry skills, and spiritual development.</p>
+
+      <h2>What We Believe And Teach</h2>
+      <ul>
+        <li>The Divine Inspiration and Authority of the Holy Scripture (1 Tim. 3:16)</li>
+        <li>The Unity of the God-head and the Trinity of the Persons therein (1 John 5:7)</li>
+        <li>The Virgin Birth, Sinless Life, Atoning Death, and Triumphant Bodily Resurrection of Jesus Christ</li>
+        <li>Justification and Sanctification through the finished work of Christ</li>
+        <li>The Baptism of the Holy Spirit for believers with signs following</li>
+        <li>Church Government by Apostles, Prophets, Evangelists, Pastors, Teachers, Elders, and Deacons</li>
+        <li>Divine healing through faith in His name</li>
+      </ul>
+
+      <p style={{ marginTop: '30px' }}><a href="/admission" style={{ background: '#0A1F44', color: 'white', padding: '12px 25px', borderRadius: '8px', textDecoration: 'none' }}>Apply Now</a></p>
+    </main>
+  )
+}
